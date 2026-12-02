@@ -38,7 +38,7 @@ I build AI agent systems end to end.<br>
 ## Work
 
 - **ConveneIn Co., Ltd.** · Cloud Automation Engineer (contract) · Jul – Aug 2026. Automated invitations, scheduling and lodging for hundreds of faculty at a medical conference. In production, one person now runs coordination that several staff used to split, and the department's operating efficiency rose 45%+.
-- **Freelance** · AI Workflow Automation Engineer for SMEs and a medical society · Mar 2025 – present. Automated 5+ core SME workflows and built a lightweight ERP-style internal system. For the medical society, designed a privacy-preserving pipeline where a local LLM masks patient data before a commercial LLM analyzes it, unblocking a stalled project.
+- **Freelance** · AI Workflow Automation Engineer for SMEs and a medical society · Mar 2025 – present. Ran multiple workflow-automation improvement projects for SMEs and built a lightweight ERP-style internal system. For the medical society, designed a privacy-preserving pipeline where a local LLM masks patient data before a commercial LLM analyzes it, unblocking a stalled project.
 
 ## Contests
 
@@ -57,7 +57,7 @@ Python · TypeScript · Rust (NEAR contracts) · MCP servers · LangGraph · RAG
 <details>
 <summary>한국어</summary>
 
-**유영인 (Youngin Lyoo)** · LLM 평가·AI 에이전트 엔지니어 · 서울
+**유영인 (Youngin Lyoo)** · LLM 평가·AI 에이전트 엔지니어 · 경기 수원
 
 **한눈에**
 - 삼성 SCPC AI 챌린지 10위 / 640명 (2026)
@@ -74,7 +74,7 @@ Python · TypeScript · Rust (NEAR contracts) · MCP servers · LangGraph · RAG
 
 **경력**
 - **(주)컨빈인 ConveneIn** · 클라우드 자동화 엔지니어(계약직) · 2026.07 – 2026.08. 의학 컨퍼런스 교수 수백 명의 초청·일정·숙박 연락을 자동화했습니다. 실제 운영에서 여러 명이 나누던 조율을 한 사람이 맡게 되었고, 부서 운영 효율이 45% 이상 좋아졌습니다.
-- **프리랜서** · AI/AX 워크플로우 자동화 엔지니어, 중소기업·의학회 · 2025.03 – 현재. 중소기업 핵심 업무 5개 이상을 자동화하고 경량 ERP형 내부 시스템을 만들었습니다. 의학회에는 로컬 LLM이 환자 데이터를 먼저 가린 뒤 상용 LLM이 분석하는 개인정보 보호 파이프라인을 설계해, 멈춰 있던 프로젝트를 다시 움직였습니다.
+- **프리랜서** · AI/AX 워크플로우 자동화 엔지니어, 중소기업·의학회 · 2025.03 – 현재. 중소기업 대상 업무 자동화 개선 프로젝트를 다수 진행하고 경량 ERP형 내부 시스템을 만들었습니다. 의학회에는 로컬 LLM이 환자 데이터를 먼저 가린 뒤 상용 LLM이 분석하는 개인정보 보호 파이프라인을 설계해, 멈춰 있던 프로젝트를 다시 움직였습니다.
 
 **대회**
 - **삼성전자 대학생 프로그래밍 챌린지(SCPC) AI 챌린지** · 2026: 10위 / 640명
