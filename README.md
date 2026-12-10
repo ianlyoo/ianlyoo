@@ -34,7 +34,12 @@ I build AI agent systems, evaluation harnesses, and specialized open-weight mode
 
 - **Appier** · Account Operations Intern · Dec 2026 – Present.
 - **ConveneIn Co., Ltd.** · Cloud Automation Engineer (Contract) · Jul – Oct 2026. Automated invitations, scheduling, and lodging coordination for hundreds of medical-conference faculty and maintained the system in production over three months, raising department operating efficiency by 45%+. Also designed a two-stage privacy-preserving pipeline for a medical society where a local model masks sensitive patient data before a commercial model analyzes it, restarting a stalled project.
-- **Freelance (SMEs)** · AI Workflow Automation Engineer · Sep 2023 – Oct 2024. Delivered workflow-automation projects for small and mid-sized businesses and built a lightweight internal ERP system.
+- **Freelance (SMEs)** · AI Workflow Automation Engineer · Sep 2023 – Feb 2024. Delivered workflow-automation projects for small and mid-sized businesses and built a lightweight internal ERP system.
+
+## Education
+
+- **University of California, Irvine (UCI)** · B.S. in Computer Engineering (Undergraduate) · ICS coursework GPA 3.50/4.00 · SAT 1530/1600.
+- **Hanyang University** · Exchange Student, Computer Science · Mar – Jun 2024.
 
 ## Contests
 
@@ -75,7 +80,11 @@ Python · TypeScript · C#/.NET · Kotlin · PyTorch · LoRA/PEFT · PostgreSQL 
 **경력**
 - **Appier** · Account Operations Intern · 2026.12 – 현재.
 - **(주)컨빈인 ConveneIn** · 클라우드 자동화 엔지니어(계약직) · 2026.07 – 2026.10. 의학 컨퍼런스 교수 수백 명의 초청·일정·숙박 조율을 자동화하고 3개월간 실운영 유지보수를 맡아 부서 운영 효율을 45% 이상 높였습니다. 또한 의학회를 위해 로컬 모델이 환자 데이터를 먼저 마스킹한 뒤 상용 모델이 분석하는 2단계 파이프라인을 설계해 중단됐던 프로젝트를 재개했습니다.
-- **프리랜서(중소기업)** · AI 워크플로우 자동화 엔지니어 · 2023.09 – 2024.10. 중소기업 업무 자동화 개선 프로젝트 다수를 수행하고 경량 내부 ERP 시스템을 구축했습니다.
+- **프리랜서(중소기업)** · AI 워크플로우 자동화 엔지니어 · 2023.09 – 2024.02. 중소기업 업무 자동화 개선 프로젝트 다수를 수행하고 경량 내부 ERP 시스템을 구축했습니다.
+
+**학력**
+- **UC Irvine** · Computer Engineering 학부 (컴퓨터과학 과목 GPA 3.50/4.00 · SAT 1530/1600)
+- **한양대학교** · 컴퓨터공학 교환학생 · 2024.03 – 2024.06
 
 **대회**
 - **삼성전자 대학생 프로그래밍 챌린지(SCPC) AI 챌린지** · 2026, 개인: 10위 / 640명
