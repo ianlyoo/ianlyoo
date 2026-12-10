@@ -39,7 +39,7 @@ I build AI agent systems, evaluation harnesses, and specialized open-weight mode
 ## Education
 
 - **University of California, Irvine (UCI)** · B.S. in Computer Engineering (Undergraduate) · ICS coursework GPA 3.50/4.00 · SAT 1530/1600.
-- **Hanyang University** · Exchange Student, Computer Science · Mar – Jun 2024.
+- **Hanyang University** · Exchange Student, Computer Science · Spring 2024.
 
 ## Contests
 
@@ -84,7 +84,7 @@ Python · TypeScript · C#/.NET · Kotlin · PyTorch · LoRA/PEFT · PostgreSQL 
 
 **학력**
 - **UC Irvine** · Computer Engineering 학부 (컴퓨터과학 과목 GPA 3.50/4.00 · SAT 1530/1600)
-- **한양대학교** · 컴퓨터공학 교환학생 · 2024.03 – 2024.06
+- **한양대학교** · 컴퓨터공학 교환학생 · 2024년 1학기
 
 **대회**
 - **삼성전자 대학생 프로그래밍 챌린지(SCPC) AI 챌린지** · 2026, 개인: 10위 / 640명
